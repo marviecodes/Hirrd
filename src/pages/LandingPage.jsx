@@ -35,7 +35,7 @@ function LandingPage() {
         </p>
       </section>
 
-      <div className="flex gap-6 justify-center">
+      <div className="flex flex-col gap-6 justify-center sm:flex-row items-center">
         <Link to="/jobs">
           <Button variant="blue" size="xl">
             Find Jobs

@@ -28,7 +28,7 @@ function Header() {
   };
   return (
     <>
-      <nav className="py-4 flex justify-between items-center">
+      <nav className="py-4 px-2 flex justify-between items-center">
         <Link to="/">
           <img src="/logo.png" alt="Logo" className="h-20" />
         </Link>
@@ -73,7 +73,7 @@ function Header() {
 
         {showSignIn && (
           <div
-            className="fixed inset-0 flex items-center justify-center bg-black/30 backdrop-blur-sm"
+            className="fixed inset-0 z-10 flex items-center justify-center bg-black/30 backdrop-blur-sm"
             onClick={handleOverLayClick}
           >
             <SignIn
