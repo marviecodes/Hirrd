@@ -73,7 +73,7 @@ function Header() {
 
         {showSignIn && (
           <div
-            className="fixed inset-0 flex items-center justify-center bg-opacity-50"
+            className="fixed inset-0 flex items-center justify-center bg-black/30 backdrop-blur-sm"
             onClick={handleOverLayClick}
           >
             <SignIn
