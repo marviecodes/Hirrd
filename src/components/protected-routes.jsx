@@ -10,6 +10,13 @@ function ProtectedRoute({ children }) {
   }
 
   // Check onboarding status (i.e is the user a candidate or a recruiter?)
+  if (
+    user !== undefined &&
+    !user.unsafeMetadata?.role &&
+    pathname !== "/onboarding"
+  ) {
+    return <Navigate to="/onboarding" />;
+  }
 
   return children;
 }
